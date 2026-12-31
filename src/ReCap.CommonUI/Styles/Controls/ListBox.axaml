@@ -23,13 +23,10 @@
 		</Setter>
 		<Setter Property="ItemsPanel">
 			<ItemsPanelTemplate>
-				<StackPanel x:Name="PART_ItemsPanel" />
+				<VirtualizingStackPanel x:Name="PART_ItemsPanel" />
 			</ItemsPanelTemplate>
 		</Setter>
 	
-		<Style Selector="^ /template/ StackPanel#PART_ItemsPanel">
-			<Setter Property="Spacing" Value="2" />
-		</Style>
 		<Style Selector="^.fitts-law-list">
 			<Setter Property="Margin" Value="-8,0,0,0" />
 		</Style>

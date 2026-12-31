@@ -7,6 +7,8 @@
 		<Setter Property="BorderBrush" Value="{DynamicResource ListBoxItem.BorderBrush.Idle}" />
 		<Setter Property="Foreground" Value="{DynamicResource ListBoxItem.Foreground.Idle}" />
 		<Setter Property="Padding" Value="8" />
+		<!-- VirtualizingStackPanel has no Spacing, so the gap between items belongs to the items. -->
+		<Setter Property="Margin" Value="0,0,0,2" />
 		<Setter Property="CornerRadius" Value="4,0,4,0" />
 		<Setter Property="Template">
 			<ControlTemplate>
